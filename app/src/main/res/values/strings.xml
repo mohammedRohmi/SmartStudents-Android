@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartStudents</string>
+    <string name="university_ar">الجامعة الإسلامية بغزة</string>
+    <string name="university_en">Islamic University of Gaza</string>
+    <string name="app_subtitle">Student Management System</string>
+
+    <!-- Login -->
+    <string name="login_title">Login</string>
+    <string name="hint_student_id">Student ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="no_account_prompt">Don\'t have an account?</string>
+    <string name="link_register">Register</string>
+
+    <!-- Register -->
+    <string name="create_account_title">Create Account</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_phone_optional">Phone Number (Optional)</string>
+    <string name="label_major">Major</string>
+    <string name="hint_select_major">Select Major</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_register">Register</string>
+    <string name="have_account_prompt">Already have an account?</string>
+
+    <!-- Home -->
+    <string name="welcome_format">Welcome,\n%1$s</string>
+    <string name="student_id_format">Student ID: %1$s</string>
+    <string name="total_students_label">Total Students</string>
+    <string name="avg_gpa_label">Avg GPA</string>
+    <string name="honor_list_label">Honor List</string>
+    <string name="tap_for_analytics">Tap for Analytics &amp; Chart</string>
+    <string name="home_view_students">View Students</string>
+    <string name="home_add_student">Add Student</string>
+    <string name="home_my_profile">My Profile</string>
+    <string name="home_logout">Logout</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Statistics &amp; Analytics</string>
+    <string name="analytics_highest_gpa">Highest GPA</string>
+    <string name="analytics_distribution_title">Students by Major</string>
+    <string name="analytics_top_student_format">Top: %1$s</string>
+    <string name="analytics_honor_subtitle">GPA ≥ 3.50</string>
+    <string name="analytics_no_data">Add students to see analytics.</string>
+    <string name="btn_export_csv">Export CSV</string>
+    <string name="btn_export_pdf">Export PDF</string>
+    <string name="btn_backup_db">Backup DB</string>
+    <string name="btn_restore_db">Restore DB</string>
+    <string name="section_data_tools">Data &amp; Backup</string>
+
+    <!-- Students List -->
+    <string name="students_list_title">Students List</string>
+    <string name="search_students_hint">Search by name, ID, or major</string>
+    <string name="empty_students_message">No students found.\nTap + to add a new student.</string>
+    <string name="student_meta_format">ID: %1$s  |  %2$s</string>
+    <string name="filter_all">All</string>
+    <string name="swipe_hint">Swipe right to edit · Swipe left to delete</string>
+    <string name="sort_title">Sort Students</string>
+    <string name="sort_default">Default (Date Added)</string>
+    <string name="sort_name_asc">Name (A → Z)</string>
+    <string name="sort_name_desc">Name (Z → A)</string>
+    <string name="sort_gpa_desc">GPA (High → Low)</string>
+    <string name="sort_gpa_asc">GPA (Low → High)</string>
+    <string name="sort_id_asc">Student ID (Ascending)</string>
+    <string name="student_deleted_undo">%1$s deleted</string>
+    <string name="action_undo">UNDO</string>
+    <string name="student_restored">%1$s restored</string>
+
+    <!-- Add / Edit Student -->
+    <string name="add_student_title">Add Student</string>
+    <string name="edit_student_title">Edit Student</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="label_student_photo">Student Photo</string>
+    <string name="btn_choose_image">Choose Image</string>
+    <string name="hint_gpa">GPA (0.00 - 4.00)</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="student_id_locked_helper">Student ID cannot be changed</string>
+
+    <!-- Student Details -->
+    <string name="student_details_title">Student Details</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_gpa">GPA</string>
+    <string name="not_provided">Not provided</string>
+    <string name="action_email">Email</string>
+    <string name="action_call">Call</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_share">Share</string>
+    <string name="btn_edit_student">Edit Student</string>
+    <string name="btn_delete_student">Delete Student</string>
+    <string name="no_phone_error">No phone number saved for this student</string>
+    <string name="no_email_app_error">No email app found on this device</string>
+    <string name="share_student_title">Share Student Card</string>
+
+    <!-- Profile & Preferences -->
+    <string name="my_profile_title">My Profile</string>
+    <string name="btn_edit_profile">Edit Profile</string>
+    <string name="btn_change_password">Change Password</string>
+    <string name="section_preferences">Preferences</string>
+    <string name="label_dark_mode">Dark Mode</string>
+    <string name="label_language">Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="hint_current_password">Current Password</string>
+    <string name="hint_new_password">New Password (min 6 chars)</string>
+    <string name="hint_confirm_new_password">Confirm New Password</string>
+    <string name="password_updated_success">Password updated successfully</string>
+    <string name="current_password_incorrect">Current password is incorrect</string>
+
+    <!-- Drawer -->
+    <string name="drawer_home">Home</string>
+    <string name="drawer_students">Students List</string>
+    <string name="drawer_add_student">Add Student</string>
+    <string name="drawer_analytics">Statistics &amp; Analytics</string>
+    <string name="drawer_profile">My Profile</string>
+    <string name="drawer_section_data">Data &amp; Backup</string>
+    <string name="drawer_section_prefs">Appearance &amp; Account</string>
+    <string name="drawer_toggle_theme">Switch Light / Dark</string>
+    <string name="drawer_toggle_lang">Switch EN / العربية</string>
+
+    <!-- Backup / Export Messages -->
+    <string name="export_csv_success">CSV exported successfully (%1$d students)</string>
+    <string name="export_pdf_success">PDF exported successfully (%1$d students)</string>
+    <string name="backup_success">Database backup saved successfully</string>
+    <string name="restore_success">Database restored successfully. Reloading…</string>
+    <string name="restore_invalid_error">Selected file is not a valid SmartStudents backup</string>
+    <string name="operation_failed">Operation failed. Please try again.</string>
+    <string name="confirm_restore_title">Restore Database</string>
+    <string name="confirm_restore_message">Restoring a backup will replace current data with the selected file. Continue?</string>
+    <string name="btn_restore">Restore</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="confirm_delete_title">Delete Student</string>
+    <string name="confirm_delete_message">Are you sure you want to delete %1$s? This action cannot be undone.</string>
+    <string name="confirm_logout_title">Logout</string>
+    <string name="confirm_logout_message">Are you sure you want to log out of your account?</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_university_logo">Islamic University of Gaza logo</string>
+    <string name="cd_student_photo">Student photo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_menu">Open navigation menu</string>
+    <string name="cd_add_student">Add new student</string>
+    <string name="cd_sort_students">Sort students</string>
+    <string name="cd_open_details">Open student details</string>
+
+    <!-- Validation -->
+    <string name="err_id_required">Student ID is required</string>
+    <string name="err_password_required">Password is required</string>
+    <string name="err_invalid_login">Invalid Student ID or Password</string>
+    <string name="err_full_name">Enter a valid full name</string>
+    <string name="err_student_id">Enter a valid numeric Student ID</string>
+    <string name="err_student_id_exists">A student with this ID already exists</string>
+    <string name="err_user_id_exists">This Student ID is already registered</string>
+    <string name="err_email">Enter a valid email address</string>
+    <string name="err_major">Please select a major</string>
+    <string name="err_password_length">Password must be at least 6 characters</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="err_gpa_range">Enter a GPA between 0.00 and 4.00</string>
+    <string name="msg_welcome_user">Welcome, %1$s!</string>
+    <string name="msg_login_failed">Login failed. Check your Student ID and password or register.</string>
+    <string name="msg_account_created">Account created successfully! Please login.</string>
+    <string name="msg_student_added">Student added successfully</string>
+    <string name="msg_student_updated">Student updated successfully</string>
+    <string name="msg_profile_updated">Profile updated successfully</string>
+
+    <!-- Majors Dropdown -->
+    <string-array name="majors_list">
+        <item>Mobile Computing</item>
+        <item>Software Development</item>
+        <item>Networks</item>
+        <item>Multimedia</item>
+        <item>Computer Science</item>
+        <item>Information Systems</item>
+        <item>Cybersecurity</item>
+        <item>Artificial Intelligence</item>
+    </string-array>
+</resources>

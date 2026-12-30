@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartStudents</string>
+    <string name="university_ar">الجامعة الإسلامية بغزة</string>
+    <string name="university_en">Islamic University of Gaza</string>
+    <string name="app_subtitle">نظام إدارة شؤون الطلبة</string>
+
+    <!-- Login -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="hint_student_id">الرقم الجامعي</string>
+    <string name="hint_password">كلمة المرور</string>
+    <string name="btn_login">دخول</string>
+    <string name="no_account_prompt">ليس لديك حساب؟</string>
+    <string name="link_register">إنشاء حساب</string>
+
+    <!-- Register -->
+    <string name="create_account_title">إنشاء حساب</string>
+    <string name="hint_full_name">الاسم الكامل</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_phone_optional">رقم الجوال (اختياري)</string>
+    <string name="label_major">التخصص</string>
+    <string name="hint_select_major">اختر التخصص</string>
+    <string name="label_gender">الجنس</string>
+    <string name="gender_male">ذكر</string>
+    <string name="gender_female">أنثى</string>
+    <string name="hint_confirm_password">تأكيد كلمة المرور</string>
+    <string name="btn_register">تسجيل</string>
+    <string name="have_account_prompt">لديك حساب بالفعل؟</string>
+
+    <!-- Home -->
+    <string name="welcome_format">أهلاً بك،\n%1$s</string>
+    <string name="student_id_format">الرقم الجامعي: %1$s</string>
+    <string name="total_students_label">إجمالي الطلاب</string>
+    <string name="avg_gpa_label">متوسط المعدل</string>
+    <string name="honor_list_label">لوحة الشرف</string>
+    <string name="tap_for_analytics">اضغط لعرض الإحصائيات والرسوم البيانية</string>
+    <string name="home_view_students">عرض الطلاب</string>
+    <string name="home_add_student">إضافة طالب</string>
+    <string name="home_my_profile">ملفي الشخصي</string>
+    <string name="home_logout">تسجيل الخروج</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">الإحصائيات والتحليلات</string>
+    <string name="analytics_highest_gpa">أعلى معدل</string>
+    <string name="analytics_distribution_title">توزيع الطلاب حسب التخصص</string>
+    <string name="analytics_top_student_format">الأول: %1$s</string>
+    <string name="analytics_honor_subtitle">المعدل ≥ 3.50</string>
+    <string name="analytics_no_data">أضف طلاباً لعرض الإحصائيات.</string>
+    <string name="btn_export_csv">تصدير CSV</string>
+    <string name="btn_export_pdf">تصدير PDF</string>
+    <string name="btn_backup_db">نسخ احتياطي</string>
+    <string name="btn_restore_db">استعادة نسخة</string>
+    <string name="section_data_tools">البيانات والنسخ الاحتياطي</string>
+
+    <!-- Students List -->
+    <string name="students_list_title">قائمة الطلاب</string>
+    <string name="search_students_hint">ابحث بالاسم أو الرقم أو التخصص</string>
+    <string name="empty_students_message">لا يوجد طلاب مطابقون.\nاضغط + لإضافة طالب جديد.</string>
+    <string name="student_meta_format">الرقم: %1$s  |  %2$s</string>
+    <string name="filter_all">الكل</string>
+    <string name="swipe_hint">اسحب يميناً للتعديل · اسحب يساراً للحذف</string>
+    <string name="sort_title">ترتيب الطلاب</string>
+    <string name="sort_default">الافتراضي (تاريخ الإضافة)</string>
+    <string name="sort_name_asc">الاسم (أ → ي)</string>
+    <string name="sort_name_desc">الاسم (ي → أ)</string>
+    <string name="sort_gpa_desc">المعدل (الأعلى → الأقل)</string>
+    <string name="sort_gpa_asc">المعدل (الأقل → الأعلى)</string>
+    <string name="sort_id_asc">الرقم الجامعي (تصاعدي)</string>
+    <string name="student_deleted_undo">تم حذف %1$s</string>
+    <string name="action_undo">تراجع</string>
+    <string name="student_restored">تم استرجاع %1$s</string>
+
+    <!-- Add / Edit Student -->
+    <string name="add_student_title">إضافة طالب</string>
+    <string name="edit_student_title">تعديل طالب</string>
+    <string name="edit_profile_title">تعديل الملف الشخصي</string>
+    <string name="label_student_photo">صورة الطالب</string>
+    <string name="btn_choose_image">اختر صورة</string>
+    <string name="hint_gpa">المعدل التراكمي (0.00 - 4.00)</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_save">حفظ</string>
+    <string name="student_id_locked_helper">لا يمكن تغيير الرقم الجامعي</string>
+
+    <!-- Student Details -->
+    <string name="student_details_title">تفاصيل الطالب</string>
+    <string name="label_student_id">الرقم الجامعي</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="label_phone">رقم الجوال</string>
+    <string name="label_gpa">المعدل التراكمي</string>
+    <string name="not_provided">غير مضاف</string>
+    <string name="action_email">إيميل</string>
+    <string name="action_call">اتصال</string>
+    <string name="action_whatsapp">واتساب</string>
+    <string name="action_share">مشاركة</string>
+    <string name="btn_edit_student">تعديل الطالب</string>
+    <string name="btn_delete_student">حذف الطالب</string>
+    <string name="no_phone_error">لا يوجد رقم جوال مسجل لهذا الطالب</string>
+    <string name="no_email_app_error">لا يوجد تطبيق بريد إلكتروني على الجهاز</string>
+    <string name="share_student_title">مشاركة بطاقة الطالب</string>
+
+    <!-- Profile & Preferences -->
+    <string name="my_profile_title">ملفي الشخصي</string>
+    <string name="btn_edit_profile">تعديل الملف الشخصي</string>
+    <string name="btn_change_password">تغيير كلمة المرور</string>
+    <string name="section_preferences">التخصيص</string>
+    <string name="label_dark_mode">الوضع الليلي</string>
+    <string name="label_language">اللغة</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="change_password_title">تغيير كلمة المرور</string>
+    <string name="hint_current_password">كلمة المرور الحالية</string>
+    <string name="hint_new_password">كلمة المرور الجديدة (6 أحرف على الأقل)</string>
+    <string name="hint_confirm_new_password">تأكيد كلمة المرور الجديدة</string>
+    <string name="password_updated_success">تم تحديث كلمة المرور بنجاح</string>
+    <string name="current_password_incorrect">كلمة المرور الحالية غير صحيحة</string>
+
+    <!-- Drawer -->
+    <string name="drawer_home">الرئيسية</string>
+    <string name="drawer_students">قائمة الطلاب</string>
+    <string name="drawer_add_student">إضافة طالب</string>
+    <string name="drawer_analytics">الإحصائيات والتحليلات</string>
+    <string name="drawer_profile">ملفي الشخصي</string>
+    <string name="drawer_section_data">البيانات والنسخ الاحتياطي</string>
+    <string name="drawer_section_prefs">المظهر والحساب</string>
+    <string name="drawer_toggle_theme">تبديل الوضع الليلي / الفاتح</string>
+    <string name="drawer_toggle_lang">تبديل العربية / EN</string>
+
+    <!-- Backup / Export Messages -->
+    <string name="export_csv_success">تم تصدير ملف CSV بنجاح (%1$d طالب)</string>
+    <string name="export_pdf_success">تم تصدير ملف PDF بنجاح (%1$d طالب)</string>
+    <string name="backup_success">تم حفظ النسخة الاحتياطية بنجاح</string>
+    <string name="restore_success">تمت استعادة قاعدة البيانات بنجاح. جارٍ التحديث…</string>
+    <string name="restore_invalid_error">الملف المختار ليس نسخة احتياطية صالحة للتطبيق</string>
+    <string name="operation_failed">تعذر تنفيذ العملية. حاول مرة أخرى.</string>
+    <string name="confirm_restore_title">استعادة قاعدة البيانات</string>
+    <string name="confirm_restore_message">ستؤدي الاستعادة إلى استبدال البيانات الحالية بالملف المختار. هل تريد المتابعة؟</string>
+    <string name="btn_restore">استعادة</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="confirm_delete_title">حذف الطالب</string>
+    <string name="confirm_delete_message">هل أنت متأكد من حذف %1$s؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="confirm_logout_title">تسجيل الخروج</string>
+    <string name="confirm_logout_message">هل أنت متأكد من تسجيل الخروج من حسابك؟</string>
+    <string name="btn_delete">حذف</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_university_logo">شعار الجامعة الإسلامية بغزة</string>
+    <string name="cd_student_photo">صورة الطالب</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_menu">فتح القائمة الجانبية</string>
+    <string name="cd_add_student">إضافة طالب جديد</string>
+    <string name="cd_sort_students">ترتيب الطلاب</string>
+    <string name="cd_open_details">فتح تفاصيل الطالب</string>
+
+    <!-- Validation -->
+    <string name="err_id_required">الرقم الجامعي مطلوب</string>
+    <string name="err_password_required">كلمة المرور مطلوبة</string>
+    <string name="err_invalid_login">الرقم الجامعي أو كلمة المرور غير صحيحة</string>
+    <string name="err_full_name">أدخل الاسم الكامل بشكل صحيح</string>
+    <string name="err_student_id">أدخل رقماً جامعياً صحيحاً</string>
+    <string name="err_student_id_exists">يوجد طالب مسجل بهذا الرقم بالفعل</string>
+    <string name="err_user_id_exists">هذا الرقم الجامعي مسجل مسبقاً</string>
+    <string name="err_email">أدخل بريداً إلكترونياً صحيحاً</string>
+    <string name="err_major">يرجى اختيار التخصص</string>
+    <string name="err_password_length">يجب أن تكون كلمة المرور 6 أحرف على الأقل</string>
+    <string name="err_password_mismatch">كلمتا المرور غير متطابقتين</string>
+    <string name="err_gpa_range">أدخل معدلاً بين 0.00 و 4.00</string>
+    <string name="msg_welcome_user">أهلاً بك، %1$s!</string>
+    <string name="msg_login_failed">فشل الدخول. تأكد من الرقم وكلمة المرور أو أنشئ حساباً.</string>
+    <string name="msg_account_created">تم إنشاء الحساب بنجاح! يمكنك الدخول الآن.</string>
+    <string name="msg_student_added">تمت إضافة الطالب بنجاح</string>
+    <string name="msg_student_updated">تم تحديث بيانات الطالب بنجاح</string>
+    <string name="msg_profile_updated">تم تحديث الملف الشخصي بنجاح</string>
+
+    <!-- Majors stay canonical English values for consistent DB filtering -->
+    <string-array name="majors_list">
+        <item>Mobile Computing</item>
+        <item>Software Development</item>
+        <item>Networks</item>
+        <item>Multimedia</item>
+        <item>Computer Science</item>
+        <item>Information Systems</item>
+        <item>Cybersecurity</item>
+        <item>Artificial Intelligence</item>
+    </string-array>
+</resources>

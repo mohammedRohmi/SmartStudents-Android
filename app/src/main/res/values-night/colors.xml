@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- IUG SmartStudents Brand Palette (Dark) -->
+    <color name="primary_green">#FF1B9A5E</color>
+    <color name="primary_green_dark">#FF66D19E</color>
+    <color name="primary_green_pressed">#FF147D4B</color>
+    <color name="soft_green_bg">#FF1A2B22</color>
+    <color name="avatar_green">#FF2B8A5C</color>
+    <color name="gold_accent">#FFF5C438</color>
+
+    <!-- Adaptive Surfaces & Text (Dark) -->
+    <color name="bg_screen">#FF111614</color>
+    <color name="bg_card">#FF1B221F</color>
+    <color name="bg_toolbar">#FF0D4A2E</color>
+    <color name="nav_bar_color">#FF111614</color>
+    <color name="text_primary">#FFEBF1EE</color>
+    <color name="text_secondary">#FFA5B4AC</color>
+    <color name="text_hint">#FF7E8E86</color>
+    <color name="stroke_gray">#FF2E3A34</color>
+    <color name="divider_gray">#FF26302B</color>
+    <color name="surface_muted">#FF242E29</color>
+    <color name="progress_track">#FF24302A</color>
+    <color name="chip_bg_checked">#FF1B9A5E</color>
+    <color name="chip_bg_unchecked">#FF1F2824</color>
+    <color name="chip_text_checked">#FFFFFFFF</color>
+    <color name="chip_text_unchecked">#FFD8E2DC</color>
+    <color name="chart_track">#FF25322B</color>
+    <color name="accent_blue">#FF64B5F6</color>
+    <color name="accent_whatsapp">#FF4AD66D</color>
+
+    <!-- Semantic -->
+    <color name="danger_red">#FFEF5350</color>
+    <color name="danger_red_soft">#FF2E1B1B</color>
+    <color name="swipe_edit_bg">#FF1B9A5E</color>
+    <color name="swipe_delete_bg">#FFD64541</color>
+</resources>
